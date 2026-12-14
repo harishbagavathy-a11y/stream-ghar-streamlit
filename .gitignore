@@ -1,0 +1,6 @@
+# Local runtime secrets & data (do not commit credentials)
+.streamlit/secrets.toml
+auth_config.json
+__pycache__/
+*.pyc
+.DS_Store
